@@ -4,7 +4,7 @@ A small gift app: a **farm diary**, a **live Kolhapur weather check** and a **cr
 
 ![Cover](docs/cover.png)
 
-- **Live app:** _add the Vercel URL here after deploying_
+- **Live app:** https://farm-diary-gift.vercel.app
 - **Stack:** React + Vite + TypeScript, shadcn/ui, Aceternity UI (Background Beams, Spotlight, Text Generate Effect, Moving Border) with motion. No backend, no database.
 
 ## What it does
